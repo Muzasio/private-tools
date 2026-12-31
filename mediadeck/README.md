@@ -1,10 +1,10 @@
-# video-text-extraction
+# mediadeck
 
 **Turn videos into text you can search.**
 
 ![A note made from a video, with summary and key points](images/library.png)
 
-## What is video-text-extraction?
+## What is mediadeck?
 
 Useful commands and tips are often hidden inside short videos. This tool reads the text on screen and the speech, then writes a note.
 

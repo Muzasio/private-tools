@@ -26,7 +26,7 @@ Screenshots use example data.
 <table>
 <tr>
 <td width="50%" valign="top"><a href="personal-ai/README.md"><img src="personal-ai/images/personal-ai.png" alt="Diagram: task, local model, tool-call repair, hands and eyes" width="100%"></a><br><b><a href="personal-ai/README.md">Personal AI</a></b><br>An offline-first assistant for a low-end PC, with its own mouse, keyboard and screen reading.</td>
-<td width="50%" valign="top"><a href="video-text-extraction/README.md"><img src="video-text-extraction/images/library.png" alt="A note made from a video, with summary and key points" width="100%"></a><br><b><a href="video-text-extraction/README.md">video-text-extraction</a></b><br>Turn videos into text you can search.</td>
+<td width="50%" valign="top"><a href="mediadeck/README.md"><img src="mediadeck/images/library.png" alt="A note made from a video, with summary and key points" width="100%"></a><br><b><a href="mediadeck/README.md">mediadeck</a></b><br>Turn videos into text you can search.</td>
 </tr>
 </table>
 
